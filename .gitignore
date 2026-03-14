@@ -1,0 +1,13 @@
+# Dependency directories
+node_modules/
+
+# Environment variables 
+.env
+
+# Production build directories (React)
+build/
+dist/
+
+# OS generated files
+.DS_Store
+Thumbs.db
